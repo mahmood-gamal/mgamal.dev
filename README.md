@@ -1,4 +1,4 @@
-# mahmoudgamal.dev
+# mgamal.dev
 
 The personal website and portfolio of **Mahmoud Gamal**, a .NET technical lead.
 
@@ -60,7 +60,7 @@ tags) and new files appear automatically in the blog list and sitemap.
 ## Deployment
 
 Import the repository into Vercel (Hobby plan). Pushes to `main` deploy to production;
-pull requests get preview deployments. Set the production domain to `mahmoudgamal.dev`
+pull requests get preview deployments. Set the production domain to `mgamal.dev`
 once DNS is configured.
 
 ## Workflow note

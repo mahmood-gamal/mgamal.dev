@@ -7,7 +7,7 @@ needs a real value or a review. Most of it lives in [`content/site.ts`](./conten
 ## Must replace (currently placeholder — do not launch with these)
 
 - [ ] **Location** — `site.location` is `"TODO: City, Country"`.
-- [ ] **Email** — `contact.email` is `hello@mahmoudgamal.dev`. Confirm this mailbox
+- [ ] **Email** — `contact.email` is `hello@mgamal.dev`. Confirm this mailbox
       exists, or change it.
 - [ ] **LinkedIn URL** — `contact.links` has `linkedin.com/in/TODO`.
 - [ ] **GitHub handle** — prefilled as `github.com/mahmood-gamal` (the repo owner).
@@ -40,7 +40,7 @@ needs a real value or a review. Most of it lives in [`content/site.ts`](./conten
 
 - [ ] Create the website's own GitHub repo and push (this is a fresh project; the
       existing `mahmoudgamal.dev` repo holds the Godot game). (MAH-5, MAH-6)
-- [ ] Connect to Vercel, set `mahmoudgamal.dev` as the domain, confirm HTTPS. (MAH-6, MAH-18)
+- [ ] Connect to Vercel, set `mgamal.dev` as the domain, confirm HTTPS. (MAH-6, MAH-18)
 - [ ] Turn on Vercel Web Analytics. (MAH-19)
 - [ ] Run Lighthouse on the deployed URL and address anything below target. (MAH-17)
 - [ ] Announce (LinkedIn, GitHub profile, CV). (MAH-20)

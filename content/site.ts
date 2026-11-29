@@ -14,8 +14,8 @@ export const site = {
   role: ".NET Technical Lead",
   // TODO: confirm — shown in the footer and contact section.
   location: "TODO: City, Country",
-  domain: "mahmoudgamal.dev",
-  url: "https://mahmoudgamal.dev",
+  domain: "mgamal.dev",
+  url: "https://mgamal.dev",
 } as const;
 
 /** Short positioning line used as the hero headline. Draft — edit to taste. */
@@ -34,7 +34,7 @@ export const hero = {
 /** Contact + social links. All TODO — confirm every value before launch. */
 export const contact = {
   // TODO: real address. Placeholder on the owned domain; confirm it exists.
-  email: "hello@mahmoudgamal.dev",
+  email: "hello@mgamal.dev",
   links: [
     {
       label: "LinkedIn",
@@ -48,7 +48,7 @@ export const contact = {
     },
     {
       label: "Email",
-      href: "mailto:hello@mahmoudgamal.dev",
+      href: "mailto:hello@mgamal.dev",
     },
   ],
   // CV download. Drop a real PDF at public/mahmoud-gamal-cv.pdf, then this works.
