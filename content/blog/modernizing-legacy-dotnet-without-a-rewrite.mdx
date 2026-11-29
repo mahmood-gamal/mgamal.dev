@@ -1,0 +1,77 @@
+export const meta = {
+  title: "Modernizing legacy .NET without a big-bang rewrite",
+  date: "2026-11-29",
+  excerpt:
+    "Rewrites are tempting and usually a trap. Here's the incremental approach I reach for instead, and why it keeps teams shipping.",
+  tags: [".NET", "modernization", "architecture"],
+};
+
+{/*
+  DRAFT POST — review before launch.
+  This is a solid starting draft written to exercise the blog + code highlighting.
+  Edit it into your own voice (or replace it) before you publish the site.
+*/}
+
+The instinct, when you inherit a creaky .NET system, is to propose a rewrite. Fresh
+solution, modern patterns, none of the old baggage. It almost never works out: the
+business keeps needing changes to the old system while the new one is built, and you
+end up maintaining two things at once with half a team on each.
+
+I'd rather modernize in place. The pattern that does most of the heavy lifting is the
+**strangler fig** — you grow the new system around the old one and let it take over
+one capability at a time, until the original can be removed.
+
+## Start with a seam, not a module
+
+The first move isn't to pick the "worst" module. It's to find a **seam**: a place where
+you can intercept behavior and route it somewhere new without the rest of the system
+noticing. In a web app, that's often a thin routing layer in front of the old handlers.
+
+```csharp
+// A minimal routing seam: new implementations opt in by name,
+// everything else falls through to the legacy handler untouched.
+public sealed class FeatureRouter(ILegacyHandler legacy)
+{
+    private readonly Dictionary<string, IHandler> _modern = new();
+
+    public void Adopt(string route, IHandler handler) => _modern[route] = handler;
+
+    public Task<Response> Handle(Request request) =>
+        _modern.TryGetValue(request.Route, out var handler)
+            ? handler.Handle(request)
+            : legacy.Handle(request);
+}
+```
+
+Now migration is a list of routes, not a cliff edge. Each one you adopt is a small,
+reversible pull request.
+
+## Make the old code testable before you touch it
+
+Legacy code is usually hard to test because it reaches out to the world directly —
+`DateTime.Now`, static gateways, `new SqlConnection(...)` inline. Before changing
+behavior, introduce boundaries so you can pin the current behavior with tests:
+
+- `TimeProvider` instead of `DateTime.Now`
+- an interface over the data access, even a thin one
+- characterization tests that assert what the system *does today*, not what it should do
+
+Those tests are your safety net. They're what let you refactor aggressively without
+holding your breath.
+
+## Migrate behavior, then data, then the schema
+
+Treat these as three separate steps, in order:
+
+1. **Behavior** — route a capability to the new code path behind the seam.
+2. **Data access** — point the new path at the same database the old one uses.
+3. **Schema** — only once a capability is fully owned by the new code, reshape its tables.
+
+Mixing these is where modernizations stall. A schema change that a dozen legacy stored
+procedures still depend on is not a small change.
+
+## The boring part is the point
+
+None of this is clever. That's deliberate. A modernization lives or dies on whether the
+team can keep shipping features the whole way through — and the quiet, incremental path
+is the one that lets them.
