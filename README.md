@@ -1,6 +1,6 @@
 # mgamal.dev
 
-The personal website and portfolio of **Mahmoud Gamal**, a .NET technical lead.
+The personal website and portfolio of **Mahmoud Gamal**, a backend technical lead.
 
 Built with Next.js (App Router, TypeScript), Tailwind CSS v4, and MDX for the blog.
 

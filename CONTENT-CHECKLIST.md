@@ -6,28 +6,30 @@ needs a real value or a review. Most of it lives in [`content/site.ts`](./conten
 
 ## Must replace (currently placeholder — do not launch with these)
 
-- [ ] **Location** — `site.location` is `"TODO: City, Country"`.
-- [ ] **Email** — `contact.email` is `hello@mgamal.dev`. Confirm this mailbox
-      exists, or change it.
-- [ ] **LinkedIn URL** — `contact.links` has `linkedin.com/in/TODO`.
-- [ ] **GitHub handle** — prefilled as `github.com/mahmood-gamal` (the repo owner).
-      Confirm it's the profile you want linked.
-- [ ] **Experience timeline** — `experience[]` is entirely invented structure. Replace
-      every role, company, date, and highlight with real history.
-- [ ] **Projects** — `projects[]` are placeholders. Write 3–5 real case studies, each
-      as problem → approach → outcome. Update `slug`, `name`, `tagline`, `tech`, and add
-      `href` where there's a link.
+- [x] **Location** — Cairo, Egypt.
+- [x] **Email** — `contact.email` is `mahmoud.gamal.ebrahim@gmail.com`.
+- [x] **LinkedIn URL** — `linkedin.com/in/mahmoudn7`.
+- [x] **GitHub handle** — `github.com/mahmood-gamal`, confirmed.
+- [x] **Experience timeline** — `experience[]` filled from the CV (5 roles, Extend →
+      Link Development). Add metrics, or trim the older roles, if you like.
+- [x] **Projects** — `projects[]` are three real case studies from the CV (SADAD
+      gateway, LLM market analysis, Node.js/PostgreSQL migration). Add a `href` or
+      real numbers if you have them.
 
-## Review / edit (draft prose, generically true but in my words, not yours)
+## Review / edit (drafted from your CV — check the wording is how you'd say it)
 
-- [ ] **Hero headline + summary** — `hero.headline`, `hero.summary`. Rewrite in your voice.
-- [ ] **Availability line** — `hero.availability`. Edit, or set to `null` to hide it.
-- [ ] **About paragraphs** — `about.paragraphs`. The middle one is a `TODO` stub.
-- [ ] **Focus areas** — `about.focus`. Confirm the three are accurate.
-- [ ] **Stack / tools** — `stack[]`. These are reasonable defaults, **not verified**.
-      Trim to what's actually true and replace the `"TODO"` entries.
+- [x] **Hero headline + summary** — written from the CV. Tweak the voice if you want.
+- [x] **Availability line** — `hero.availability` set to `null` (hidden) since you're
+      employed. Set a string to show the "open to roles" pill.
+- [x] **About paragraphs** — written from the CV.
+- [x] **Focus areas** — `about.focus`: Legacy modernization / Backend architecture /
+      Technical leadership.
+- [x] **Stack / tools** — `stack[]` rebuilt from the CV. Frontend frameworks (Angular,
+      React, jQuery) were left off the backend-focused panel — add them back if you
+      want them shown.
 - [ ] **First blog post** — `content/blog/modernizing-legacy-dotnet-without-a-rewrite.mdx`
-      is a draft I wrote to exercise the blog. Edit it into your voice or replace it.
+      is still a generic draft. It lines up with your real SADAD .NET 10 work — worth
+      rewriting around that story, or replace it.
 
 ## Personal assets (not created — would be fabricated otherwise)
 
