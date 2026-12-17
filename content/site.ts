@@ -278,6 +278,12 @@ export const otherWork: WorkLink[] = [
       "Digital-transformation software house building enterprise and government platforms across Egypt and the Gulf.",
     href: "https://linkdevelopment.com/",
   },
+  {
+    name: "A15",
+    description:
+      "Venture capital firm and builder backing early-stage technology startups across MENA.",
+    href: "https://www.a15.com/",
+  },
 ];
 
 /** Primary navigation. */
