@@ -255,22 +255,16 @@ export const otherWork: WorkLink[] = [
     href: "https://platform.extendad.com/",
   },
   {
-    name: "A15",
+    name: "Saudi Ministry of HR & Social Development",
     description:
-      "Venture capital firm and builder backing early-stage technology startups across MENA.",
-    href: "https://www.a15.com/",
+      "Government portal and digital services for Saudi Arabia's labour and social-development ministry.",
+    href: "https://www.hrsd.gov.sa/en",
   },
   {
     name: "Presidency of Egypt",
     description:
       "Official web portal of the Presidency of the Arab Republic of Egypt.",
     href: "https://www.presidency.eg/en/",
-  },
-  {
-    name: "Saudi Ministry of HR & Social Development",
-    description:
-      "Government portal and digital services for Saudi Arabia's labour and social-development ministry.",
-    href: "https://www.hrsd.gov.sa/en",
   },
   {
     name: "Platraw",
