@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { Container } from "@/components/container";
 import { ButtonLink, SectionHeading } from "@/components/ui";
-import { ProjectCard } from "@/components/project-card";
-import { site, hero, about, projects, contact } from "@/content/site";
+import { WorkCard } from "@/components/work-card";
+import { site, hero, about, otherWork, contact } from "@/content/site";
 import { getRecentPosts } from "@/lib/posts";
 
 export default async function HomePage() {
-  const featured = projects.filter((p) => p.featured).slice(0, 3);
+  const featured = otherWork.slice(0, 3);
   const posts = await getRecentPosts(2);
 
   return (
@@ -81,18 +81,18 @@ export default async function HomePage() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHeading
               title="Selected work"
-              intro="A few projects that show how I approach modernization, architecture and delivery."
+              intro="A few of the companies, platforms, and products I've worked on."
             />
             <Link
               href="/projects"
               className="text-accent text-sm hover:underline"
             >
-              All projects
+              All work
             </Link>
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {featured.map((p) => (
-              <ProjectCard key={p.slug} project={p} />
+            {featured.map((w) => (
+              <WorkCard key={w.href} work={w} />
             ))}
           </div>
         </Container>

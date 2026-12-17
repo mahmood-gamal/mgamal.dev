@@ -235,6 +235,57 @@ export function getProject(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);
 }
 
+export type WorkLink = {
+  name: string;
+  description: string;
+  href: string;
+};
+
+/**
+ * Companies, platforms, and products Mahmoud has worked on — shown as a linked
+ * list under the case studies. Descriptions state what each site/product is;
+ * they do not claim a specific personal role. Add a line per item if you want
+ * to promote any of these into a full case study in `projects` above.
+ */
+export const otherWork: WorkLink[] = [
+  {
+    name: "Extend — Ad Platform",
+    description:
+      "The advertising platform run by Extend, the ad network where I lead backend.",
+    href: "https://platform.extendad.com/",
+  },
+  {
+    name: "A15",
+    description:
+      "Venture capital firm and builder backing early-stage technology startups across MENA.",
+    href: "https://www.a15.com/",
+  },
+  {
+    name: "Presidency of Egypt",
+    description:
+      "Official web portal of the Presidency of the Arab Republic of Egypt.",
+    href: "https://www.presidency.eg/en/",
+  },
+  {
+    name: "Saudi Ministry of HR & Social Development",
+    description:
+      "Government portal and digital services for Saudi Arabia's labour and social-development ministry.",
+    href: "https://www.hrsd.gov.sa/en",
+  },
+  {
+    name: "Platraw",
+    description:
+      "B2B wholesale platform for premium food and beverage supply, based in Saudi Arabia.",
+    href: "https://www.platraw.com/ar",
+  },
+  {
+    name: "Link Development",
+    description:
+      "Digital-transformation software house building enterprise and government platforms across Egypt and the Gulf.",
+    href: "https://linkdevelopment.com/",
+  },
+];
+
 /** Primary navigation. */
 export const nav: { label: string; href: string }[] = [
   { label: "About", href: "/about" },

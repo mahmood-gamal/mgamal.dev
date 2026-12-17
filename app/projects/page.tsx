@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/container";
 import { SectionHeading } from "@/components/ui";
-import { ProjectCard } from "@/components/project-card";
-import { projects } from "@/content/site";
+import { WorkCard } from "@/components/work-card";
+import { otherWork } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description:
-    "Selected projects in .NET modernization, architecture and delivery.",
+  description: "Companies, platforms, and products Mahmoud Gamal has worked on.",
 };
 
 export default function ProjectsPage() {
@@ -15,11 +14,11 @@ export default function ProjectsPage() {
     <Container className="py-16 sm:py-20">
       <SectionHeading
         title="Projects"
-        intro="Case studies framed as problem, approach and outcome. Each one links to the details."
+        intro="Companies, platforms, and products I've worked on."
       />
       <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {projects.map((p) => (
-          <ProjectCard key={p.slug} project={p} />
+        {otherWork.map((w) => (
+          <WorkCard key={w.href} work={w} />
         ))}
       </div>
     </Container>

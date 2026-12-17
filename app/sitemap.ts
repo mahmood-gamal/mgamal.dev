@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { site, projects } from "@/content/site";
+import { site } from "@/content/site";
 import { getPostSlugs } from "@/lib/posts";
 
 const now = new Date();
@@ -14,13 +14,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }),
   );
 
-  const projectRoutes = projects.map((p) => ({
-    url: `${site.url}/projects/${p.slug}`,
-    lastModified: now,
-    changeFrequency: "monthly" as const,
-    priority: 0.6,
-  }));
-
   const slugs = await getPostSlugs();
   const postRoutes = slugs.map((slug) => ({
     url: `${site.url}/blog/${slug}`,
@@ -29,5 +22,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.5,
   }));
 
-  return [...staticRoutes, ...projectRoutes, ...postRoutes];
+  return [...staticRoutes, ...postRoutes];
 }
