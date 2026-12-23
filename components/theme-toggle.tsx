@@ -45,12 +45,12 @@ export function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
-      aria-pressed={isDark}
       className="border-border text-muted hover:border-accent hover:text-foreground inline-flex size-9 items-center justify-center rounded-md border transition-colors"
     >
-      {/* Icons swap with CSS so the right one shows even before hydration. */}
-      <SunIcon className="size-[18px] dark:hidden" />
-      <MoonIcon className="hidden size-[18px] dark:block" />
+      {/* Shows the theme you'd switch to. Icons swap with CSS so the right one
+          shows even before hydration. */}
+      <MoonIcon className="size-[18px] dark:hidden" />
+      <SunIcon className="hidden size-[18px] dark:block" />
     </button>
   );
 }

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Writing",
   description:
     "Notes on .NET, legacy modernization and leading engineering teams.",
+  alternates: { canonical: "/blog" },
 };
 
 export default async function BlogPage() {

@@ -12,9 +12,17 @@ export const site = {
   role: "Backend Technical Lead",
   // Shown in the footer and contact section.
   location: "Cairo, Egypt",
-  domain: "mgamal.dev",
-  url: "https://mgamal.dev",
+  domain: "mahmoudgamal.dev",
+  url: "https://mahmoudgamal.dev",
 } as const;
+
+/** "At a glance" card in the home hero: short label/value facts. */
+export const glance = [
+  { label: "Experience", value: "10+ years" },
+  { label: "Core stack", value: ".NET · Node.js · Azure" },
+  { label: "Roles", value: "Tech lead · Senior software" },
+  { label: "Based in", value: site.location },
+] as const;
 
 /** Short positioning line used as the hero headline. */
 export const hero = {

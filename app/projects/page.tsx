@@ -6,7 +6,9 @@ import { otherWork } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Companies, platforms, and products Mahmoud Gamal has worked on.",
+  description:
+    "Companies, platforms, and products Mahmoud Gamal has worked on.",
+  alternates: { canonical: "/projects" },
 };
 
 export default function ProjectsPage() {
