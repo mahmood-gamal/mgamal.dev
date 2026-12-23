@@ -298,6 +298,6 @@ export const otherWork: WorkLink[] = [
 export const nav: { label: string; href: string }[] = [
   { label: "About", href: "/about" },
   { label: "Projects", href: "/projects" },
-  { label: "Writing", href: "/blog" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];

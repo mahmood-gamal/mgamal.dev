@@ -68,7 +68,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           >
             <path d="M19 12H5M11 18l-6-6 6-6" />
           </svg>
-          All writing
+          All posts
         </Link>
 
         <header className="border-border mt-6 border-b pb-8">
