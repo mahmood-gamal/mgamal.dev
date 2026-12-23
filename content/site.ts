@@ -12,8 +12,8 @@ export const site = {
   role: "Backend Technical Lead",
   // Shown in the footer and contact section.
   location: "Cairo, Egypt",
-  domain: "mgamal.dev",
-  url: "https://mgamal.dev",
+  domain: "mahmoudgamal.dev",
+  url: "https://mahmoudgamal.dev",
 } as const;
 
 /** Short positioning line used as the hero headline. */

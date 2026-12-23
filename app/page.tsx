@@ -1,9 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/container";
 import { ButtonLink, SectionHeading } from "@/components/ui";
 import { WorkCard } from "@/components/work-card";
 import { site, hero, about, otherWork, contact } from "@/content/site";
 import { getRecentPosts } from "@/lib/posts";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default async function HomePage() {
   const featured = otherWork.slice(0, 3);
@@ -13,7 +18,7 @@ export default async function HomePage() {
     <>
       {/* ---- Hero ---- */}
       <section className="border-border border-b">
-        <Container className="grid gap-12 py-16 sm:py-24 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+        <Container className="grid gap-12 py-10 sm:py-24 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             {hero.availability ? (
               <p className="border-border bg-surface text-muted inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm">
@@ -25,15 +30,17 @@ export default async function HomePage() {
               </p>
             ) : null}
 
-            <p className="text-muted mt-6 text-sm">
+            <p className="text-muted text-sm sm:mt-6">
               {site.name}, {site.role}
             </p>
-            <h1 className="mt-2 text-4xl leading-[1.05] sm:text-5xl md:text-[3.4rem]">
+            <h1 className="mt-2 text-[2rem] leading-[1.05] sm:text-5xl md:text-[3.4rem]">
               {hero.headline}
             </h1>
-            <p className="text-muted mt-6 max-w-xl text-lg">{hero.summary}</p>
+            <p className="text-muted mt-5 max-w-xl text-base sm:mt-6 sm:text-lg">
+              {hero.summary}
+            </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
               <ButtonLink href="/projects">View projects</ButtonLink>
               <ButtonLink href="/contact" variant="secondary">
                 Get in touch

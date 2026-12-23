@@ -7,6 +7,7 @@ import { site, about, experience, stack } from "@/content/site";
 export const metadata: Metadata = {
   title: "About",
   description: `About ${site.name}, ${site.role}.`,
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
