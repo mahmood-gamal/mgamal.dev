@@ -21,7 +21,7 @@ export const hero = {
   headline:
     "I lead backend teams and keep long-lived systems shipping while we modernize them underneath.",
   summary:
-    "Backend technical lead at Extend, an ad network, with 10+ years building and running .NET and Node.js systems. I spend most of my time where product pressure meets legacy code — migrating services, integrating payments, and shipping LLM-powered features while the platform keeps serving traffic. I hire, mentor, and set technical direction for the teams doing the work.",
+    "Backend technical lead with 10+ years building and running .NET and Node.js systems. I spend most of my time where product pressure meets legacy code — migrating services, integrating payments, and shipping LLM-powered features while the platform keeps serving traffic. I hire, mentor, and set technical direction for the teams doing the work.",
   // Hidden by default (you're currently employed). Set a string to show a pill.
   availability: null,
 } as const;
@@ -51,9 +51,9 @@ export const contact = {
 /** Longer bio for the About page. */
 export const about = {
   paragraphs: [
-    "I'm a backend technical lead at Extend, an ad network based in Cairo. I run " +
-      "backend teams across several products — owning the technical direction, the " +
-      "hiring, and the day-to-day decisions that keep delivery predictable.",
+    "I'm a backend technical lead based in Cairo. I lead backend teams across " +
+      "products — owning the technical direction, the hiring, and the day-to-day " +
+      "decisions that keep delivery predictable.",
     "I've been writing software for over ten years. I started in .NET " +
       "consultancies, building MVC and Web API apps and spending real time on " +
       "production support and L2/L3 issues — which is where I learned how systems " +
@@ -251,7 +251,7 @@ export const otherWork: WorkLink[] = [
   {
     name: "Extend — Ad Platform",
     description:
-      "The advertising platform run by Extend, the ad network where I lead backend.",
+      "The advertising platform run by Extend, the ad network where I led backend.",
     href: "https://platform.extendad.com/",
   },
   {
