@@ -5,7 +5,7 @@ import { SectionHeading } from "@/components/ui";
 import { getAllPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
-  title: "Writing",
+  title: "Blog",
   description:
     "Notes on .NET, legacy modernization and leading engineering teams.",
   alternates: { canonical: "/blog" },
@@ -17,7 +17,7 @@ export default async function BlogPage() {
   return (
     <Container className="py-16 sm:py-20">
       <SectionHeading
-        title="Writing"
+        title="Blog"
         intro="Notes on .NET, legacy modernization and leading engineering teams."
       />
 

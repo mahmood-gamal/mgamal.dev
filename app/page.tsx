@@ -4,7 +4,7 @@ import { Container } from "@/components/container";
 import { ButtonLink, SectionHeading } from "@/components/ui";
 import { WorkCard } from "@/components/work-card";
 import { site, hero, about, glance, otherWork, contact } from "@/content/site";
-import { getRecentPosts } from "@/lib/posts";
+import { getAllPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -12,7 +12,8 @@ export const metadata: Metadata = {
 
 export default async function HomePage() {
   const featured = otherWork.slice(0, 3);
-  const posts = await getRecentPosts(2);
+  const allPosts = await getAllPosts();
+  const posts = allPosts.slice(0, 2);
 
   return (
     <>
@@ -114,18 +115,21 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      {/* ---- Writing teaser ---- */}
+      {/* ---- Blog teaser ---- */}
       {posts.length > 0 && (
         <section className="py-16 sm:py-20">
           <Container>
             <div className="flex flex-wrap items-end justify-between gap-4">
-              <SectionHeading title="Writing" />
-              <Link
-                href="/blog"
-                className="text-accent text-sm hover:underline"
-              >
-                All posts
-              </Link>
+              <SectionHeading title="Blog" />
+              {/* Only link to the full list once there is more than one post. */}
+              {allPosts.length > 1 && (
+                <Link
+                  href="/blog"
+                  className="text-accent text-sm hover:underline"
+                >
+                  All posts
+                </Link>
+              )}
             </div>
             <ul className="divide-border border-border mt-10 divide-y border-y">
               {posts.map((post) => (

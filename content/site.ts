@@ -30,8 +30,8 @@ export const hero = {
     "I lead backend teams and keep long-lived systems shipping while we modernize them underneath.",
   summary:
     "Backend technical lead with 10+ years building and running .NET and Node.js systems. I spend most of my time where product pressure meets legacy code — migrating services, integrating payments, and shipping LLM-powered features while the platform keeps serving traffic. I hire, mentor, and set technical direction for the teams doing the work.",
-  // Hidden by default (you're currently employed). Set a string to show a pill.
-  availability: null,
+  // Set to null to hide the pill, or a short string to show it.
+  availability: "Open to new roles",
 } as const;
 
 /** Contact + social links. */
@@ -127,9 +127,9 @@ export const experience: ExperienceEntry[] = [
   {
     role: "Backend Technical Lead",
     company: "Extend — The Ad Network",
-    period: "Jan 2022 — Present",
+    period: "Jan 2022 — Nov 2026",
     summary:
-      "Lead backend teams across multiple products — owning technical direction, hiring, and delivery, and working with product and business to prioritize.",
+      "Led backend teams across multiple products — owning technical direction, hiring, and delivery, and working with product and business to prioritize.",
     highlights: [
       "Led the SADAD payment gateway integration, porting the related services from .NET Framework 4.8 to .NET 10 while keeping the existing WCF/SOAP integrations working.",
       "Led the design and delivery of an LLM-powered market analysis feature that turns aggregated ad data into insights.",
@@ -298,6 +298,6 @@ export const otherWork: WorkLink[] = [
 export const nav: { label: string; href: string }[] = [
   { label: "About", href: "/about" },
   { label: "Projects", href: "/projects" },
-  { label: "Writing", href: "/blog" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
