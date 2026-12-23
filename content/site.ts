@@ -9,7 +9,7 @@
 
 export const site = {
   name: "Mahmoud Gamal",
-  role: "Backend Technical Lead",
+  role: "Technical Lead",
   // Shown in the footer and contact section.
   location: "Cairo, Egypt",
   domain: "mahmoudgamal.dev",
@@ -29,7 +29,7 @@ export const hero = {
   headline:
     "I lead backend teams and keep long-lived systems shipping while we modernize them underneath.",
   summary:
-    "Backend technical lead with 10+ years building and running .NET and Node.js systems. I spend most of my time where product pressure meets legacy code — migrating services, integrating payments, and shipping LLM-powered features while the platform keeps serving traffic. I hire, mentor, and set technical direction for the teams doing the work.",
+    "Technical lead with 10+ years building and running .NET and Node.js systems. I spend most of my time where product pressure meets legacy code — migrating services, integrating payments, and shipping LLM-powered features while the platform keeps serving traffic. I hire, mentor, and set technical direction for the teams doing the work.",
   // Set to null to hide the pill, or a short string to show it.
   availability: "Open to new roles",
 } as const;
@@ -59,7 +59,7 @@ export const contact = {
 /** Longer bio for the About page. */
 export const about = {
   paragraphs: [
-    "I'm a backend technical lead based in Cairo. I lead backend teams across " +
+    "I'm a technical lead based in Cairo. I lead backend teams across " +
       "products — owning the technical direction, the hiring, and the day-to-day " +
       "decisions that keep delivery predictable.",
     "I've been writing software for over ten years. I started in .NET " +
