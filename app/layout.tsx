@@ -48,8 +48,9 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-// Runs before paint to apply the saved theme and avoid a flash of the wrong one.
-const themeScript = `(function(){try{var t=localStorage.getItem("theme");var d=t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.classList.toggle("dark",d);document.documentElement.style.colorScheme=d?"dark":"light";}catch(e){}})();`;
+// Runs before paint to apply the theme and avoid a flash of the wrong one.
+// Default is dark; an explicit choice saved in localStorage always wins.
+const themeScript = `(function(){try{var t=localStorage.getItem("theme");var d=t?t==="dark":true;document.documentElement.classList.toggle("dark",d);document.documentElement.style.colorScheme=d?"dark":"light";}catch(e){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
