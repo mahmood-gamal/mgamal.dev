@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/container";
 import { ButtonLink, SectionHeading } from "@/components/ui";
 import { WorkCard } from "@/components/work-card";
-import { site, hero, about, otherWork, contact } from "@/content/site";
+import { site, hero, about, glance, otherWork, contact } from "@/content/site";
 import { getRecentPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
@@ -61,22 +61,15 @@ export default async function HomePage() {
               <span className="text-muted font-mono text-xs">at a glance</span>
             </div>
             <div className="divide-border divide-y">
-              {about.focus.map((f) => (
+              {glance.map((g) => (
                 <div
-                  key={f.title}
+                  key={g.label}
                   className="flex items-baseline justify-between gap-4 py-3"
                 >
-                  <dt className="text-muted text-sm">{f.title}</dt>
-                  <dd
-                    className="bg-accent size-1.5 rounded-full"
-                    aria-hidden="true"
-                  />
+                  <dt className="text-muted text-sm">{g.label}</dt>
+                  <dd className="text-right font-mono text-xs">{g.value}</dd>
                 </div>
               ))}
-              <div className="flex items-baseline justify-between gap-4 py-3">
-                <dt className="text-muted text-sm">Based in</dt>
-                <dd className="font-mono text-xs">{site.location}</dd>
-              </div>
             </div>
           </dl>
         </Container>

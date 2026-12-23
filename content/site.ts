@@ -16,6 +16,14 @@ export const site = {
   url: "https://mahmoudgamal.dev",
 } as const;
 
+/** "At a glance" card in the home hero: short label/value facts. */
+export const glance = [
+  { label: "Experience", value: "10+ years" },
+  { label: "Core stack", value: ".NET · Node.js · Azure" },
+  { label: "Roles", value: "Tech lead · Senior software" },
+  { label: "Based in", value: site.location },
+] as const;
+
 /** Short positioning line used as the hero headline. */
 export const hero = {
   headline:
